@@ -1,1 +1,1 @@
-# Cousera___
+# my-photo-gallery
